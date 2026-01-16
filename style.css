@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width:100%;
+    color: aliceblue;
+    font-family: monospace;
+}
+main{
+    height: 100%;
+    width:100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    anchor-name: --some-anchor;
+    gap: 100px;
+}
+.box{
+    /* height: 300px;
+    width: 300px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.box h1{
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.box:hover{
+    anchor-name: --some-anchor;
+}
+.red{
+    /* background-color: red; */
+    
+
+}
+.green{
+    /* background-color: green; */
+}
+.blue{
+    /* background-color: blue; */
+}
+.anchor{
+    background-color: rgb(240, 235, 228);
+    /* height: 50px;
+    width: 60px; */
+    position: absolute;
+    top:anchor(top);
+    left:anchor(left);
+    right: anchor(right);
+    bottom: anchor(bottom);
+    border-radius: 50px;
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+    pointer-events: none;
+
+
+}
